@@ -1,0 +1,371 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >> 
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >> 
+endobj
+3 0 obj
+<< /Length 6157 >>
+stream
+0.05 0.14 0.25 rg
+48 806 120 3 re f
+0 0 0 rg
+0.06 0.43 0.42 rg
+BT /F2 9 Tf 1 0 0 1 48 786.0 Tm (CEIGALL INFRA   |   INDIA   |   INR) Tj ET
+0.07 0.13 0.20 rg
+BT /F2 18 Tf 1 0 0 1 48 772.0 Tm (Bank Guarantee Tracker) Tj ET
+0.36 0.42 0.49 rg
+BT /F1 11 Tf 1 0 0 1 48 750.0 Tm (How to use the tracker for Ceigall Infra. India book. Amounts are in Indian rupees only.) Tj ET
+0.05 0.14 0.25 rg
+BT /F2 13 Tf 1 0 0 1 48 726.0 Tm (What this desk is) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 708.0 Tm (This is the Bank Guarantee Tracker for Ceigall Infra, an infrastructure company working in) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 694.0 Tm (India. It keeps one register of bank guarantees the company has asked its banks to issue,) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 680.0 Tm (and the guarantees it has received from vendors and subcontractors.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 658.0 Tm (Every amount on the desk is in Indian rupees. There is no currency switch and no) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 644.0 Tm (foreign-exchange card. A guarantee is entered at its rupee face. Issued exposure is never) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 630.0 Tm (added to received protection: one is our contingent liability, the other is cover we hold.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 608.0 Tm (Upload a bank advice PDF on Master data and settings. The rows stay out of exposure until a) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 594.0 Tm (different checker approves them. The role switcher at the bottom of the menu is a working) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 580.0 Tm (identity for that maker-checker rule, not a login.) Tj ET
+0.05 0.14 0.25 rg
+BT /F2 13 Tf 1 0 0 1 48 558.0 Tm (How the treasury cockpit works) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 540.0 Tm (The home page is the operating picture as of the date in the header, not a static year-end) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 526.0 Tm (pack. The six cards are the questions treasury asks first: how much issued exposure is still) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 512.0 Tm (outstanding, how much sanctioned limit is left, what expires soon, how much cash and) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 498.0 Tm (fixed-deposit lien is blocked, what commission is running, and how many releases are still) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 484.0 Tm (open.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 462.0 Tm (Those cards follow the header filters \(financial year, as-of date, bank, type, project,) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 448.0 Tm (status\). Bank limits do not. A project filter cannot create extra headroom at a bank,) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 434.0 Tm (because the sanctioned line is shared by the whole company, including letters of credit and) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 420.0 Tm (other drawings.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 398.0 Tm (The treasury cockpit, lower on the same page, is the decision list. It is not the exception) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 384.0 Tm (centre. It only surfaces work that has a date: renewal decisions inside 90 days, upcoming BG) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 370.0 Tm (requirements that may not fit the unused limit, fixed deposits maturing inside 90 days,) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 356.0 Tm (bank-line renewals, and amendments or invocations still waiting for a checker. Open the) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 342.0 Tm (linked screen, decide, and the item drops off once the date or the approval moves.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 320.0 Tm (Click a month on the expiry chart to filter the register to guarantees expiring in that) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 306.0 Tm (month. Outstanding means the current face after approved enhancements, reductions,) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 292.0 Tm (invocations and releases. The original face is kept and is not overwritten.) Tj ET
+0.05 0.14 0.25 rg
+BT /F2 13 Tf 1 0 0 1 48 270.0 Tm (What the exception centre is) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 252.0 Tm (The exception centre is the control room for things that break a rule or need a person,) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 238.0 Tm (separate from the executive dashboard. It is not an error log and not a list of every) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 224.0 Tm (guarantee.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 202.0 Tm (The desk builds an item when, for example, an issued guarantee expires inside seven days, a) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 188.0 Tm (claim window is about to close, a received guarantee is below the cover the contract) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 174.0 Tm (requires, a bank is past the concentration cap or the critical utilisation line, commission) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 160.0 Tm (is above the card, a fixed-deposit lien is still on after the guarantee has closed, two) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 146.0 Tm (records look like the same guarantee, or the bank advice does not match the register.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 124.0 Tm (Each item has a priority \(critical, high, medium, low\), an owner, a status and a note.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 110.0 Tm (Status moves from open to acknowledged, in progress, or resolved. Marking an item resolved) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 96.0 Tm (records the conversation. It does not change the rupee exposure. The underlying condition) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 82.0 Tm (has to be fixed: renew, enhance, approve, release the lien, or correct the record. Alerts) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 68.0 Tm (stay on this screen. Nothing is emailed.) Tj ET
+0.36 0.42 0.49 rg
+BT /F1 9 Tf 1 0 0 1 48 32 Tm (Ceigall Infra treasury handbook | page 1 of 4 | demonstration desk) Tj ET
+endstream 
+endobj
+4 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 595 842] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >> 
+endobj
+5 0 obj
+<< /Length 6337 >>
+stream
+0.05 0.14 0.25 rg
+48 806 120 3 re f
+0 0 0 rg
+0.05 0.14 0.25 rg
+BT /F2 13 Tf 1 0 0 1 48 778.0 Tm (What policy means on bank concentration) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 760.0 Tm (Policy here is a set of caps the CFO saves under Master data and settings. It is not a) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 746.0 Tm (credit rating of the bank and not a comment on service.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 724.0 Tm (Bank concentration asks one question: what share of Ceigall Infra's issued outstanding sits) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 710.0 Tm (with a single bank? If that share is above the concentration cap \(the seeded cap is 35) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 696.0 Tm (percent\), the bank is outside policy. Too much of the contingent book then depends on one) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 682.0 Tm (sanction, one documentation standard and one renewal date.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 660.0 Tm (The same page also shows utilisation and the BG-to-contract cap, because those are the other) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 646.0 Tm (policy tests. A bank can be inside its own limit and still be outside concentration policy,) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 632.0 Tm (if it holds too large a slice of the company book. The page does not rank banks.) Tj ET
+0.05 0.14 0.25 rg
+BT /F2 13 Tf 1 0 0 1 48 610.0 Tm (Watch and critical on bank and credit limits) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 592.0 Tm (Each bank line has a sanctioned non-fund limit, plus any ad hoc amount a checker has) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 578.0 Tm (approved. Utilisation is everything drawn on that line, not only bank guarantees: BG) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 564.0 Tm (outstanding, letters of credit and other shared drawings, divided by sanctioned capacity) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 550.0 Tm (plus ad hoc.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 528.0 Tm (Within policy means utilisation is still under the warning threshold \(seeded at 80 percent\)) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 514.0 Tm (and no BG sub-limit is over its own cap.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 492.0 Tm (Watch means utilisation has reached the warning threshold but is still under the critical) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 478.0 Tm (threshold \(seeded at 90 percent\), or a BG sub-limit is already above its cap. Treasury) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 464.0 Tm (should slow new issuances on that bank, shift the next guarantee, or ask for a limit) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 450.0 Tm (enhancement. Watch is a planning signal, not a breach.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 428.0 Tm (Critical means utilisation is at or above the critical threshold, or drawings are already) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 414.0 Tm (above the sanctioned line. Do not treat leftover BG sub-limit as usable if the overall line) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 400.0 Tm (is exhausted. A critical bank is also raised in the exception centre. An ad hoc increase) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 386.0 Tm (does not apply until a different checker approves it.) Tj ET
+0.05 0.14 0.25 rg
+BT /F2 13 Tf 1 0 0 1 48 364.0 Tm (What the BG release tracker is, and how it works) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 346.0 Tm (A bank guarantee does not leave the books because the expiry date has passed, or because the) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 332.0 Tm (claim period has ended. Until the beneficiary and the bank have discharged it, the) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 318.0 Tm (outstanding still uses the limit and any collateral stays blocked. Expired guarantees has) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 304.0 Tm (its own window. Nothing there is removed automatically. Clear raises a closure for a) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 290.0 Tm (different checker, and only that approval takes the guarantee off the book. The release) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 276.0 Tm (tracker is the checklist for the steps before that closure. It lists issued guarantees that) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 262.0 Tm (are expired, in a release step, closed, or disputed.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 240.0 Tm (The steps are operational, in this order. Active: the guarantee is live. Expired, claim) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 226.0 Tm (period pending: the contractual date has passed but the bank can still be claimed. Claim) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 212.0 Tm (period completed, confirmation pending: the claim window is over and we are waiting for the) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 198.0 Tm (bank to say so. Release requested: we have asked for discharge. Original BG awaited: the) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 184.0 Tm (paper instrument is still with the beneficiary. Bank processing: the bank has the request.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 170.0 Tm (FD lien removal pending: the deposit is still charged. Margin refund pending: cash margin) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 156.0 Tm (has not come back. Fully released: a checker has approved closure, and only then does) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 142.0 Tm (outstanding become nil. Invoked or disputed: the guarantee was called or is contested, and) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 128.0 Tm (it stays on the book.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 106.0 Tm (Moving a case along the early steps updates the tracker and does not by itself reduce) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 92.0 Tm (exposure. Choosing fully released raises an approval. A different checker \(CFO or Treasury) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 78.0 Tm (Head, and not the person who requested it\) must approve before the guarantee is closed and a) Tj ET
+0.36 0.42 0.49 rg
+BT /F1 9 Tf 1 0 0 1 48 32 Tm (Ceigall Infra treasury handbook | page 2 of 4 | demonstration desk) Tj ET
+endstream 
+endobj
+6 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 595 842] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >> 
+endobj
+7 0 obj
+<< /Length 5981 >>
+stream
+0.05 0.14 0.25 rg
+48 806 120 3 re f
+0 0 0 rg
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 786.0 Tm (full-release movement is posted. Collateral is released on its own screen, not by the expiry) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 772.0 Tm (date.) Tj ET
+0.05 0.14 0.25 rg
+BT /F2 13 Tf 1 0 0 1 48 750.0 Tm (How margin money and fixed deposits work) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 732.0 Tm (When a bank issues a guarantee for Ceigall Infra it often holds security. That security is) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 718.0 Tm (not the same thing as the contingent exposure. Exposure is the outstanding guarantee.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 704.0 Tm (Collateral is the cash or deposit the bank has blocked so it can pay if the guarantee is) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 690.0 Tm (invoked.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 668.0 Tm (Margin money is cash. The bank debits a current account and holds that balance against one) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 654.0 Tm (guarantee. The register stores the margin percent and the rupee amount. Mode can be none,) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 640.0 Tm (cash, fixed deposit, or mixed. A percent without a matching debit is an exception: the) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 626.0 Tm (clause exists, the money has not been evidenced.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 604.0 Tm (A fixed deposit under lien stays in the company's name, but the bank has a charge up to the) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 590.0 Tm (lien amount. It cannot be broken or used for another purpose until the bank confirms the) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 576.0 Tm (charge is lifted. The deposit has its own maturity, which can fall before the guarantee) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 562.0 Tm (expires. That maturity appears on the calendar and in the cockpit so treasury can roll it.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 540.0 Tm (Closing the guarantee does not release the deposit. Someone requests lien removal, the bank) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 526.0 Tm (confirms, and a checker approves the release. Until that status is released, the deposit) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 512.0 Tm (still counts as blocked collateral. Cash margin is refunded on the same principle and is) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 498.0 Tm (tracked as its own step. Cash and lien are added once each. They are not double-counted) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 484.0 Tm (against the outstanding.) Tj ET
+0.05 0.14 0.25 rg
+BT /F2 13 Tf 1 0 0 1 48 462.0 Tm (How to read the expiry, renewal and claim calendar) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 444.0 Tm (Three dates matter, and they are coloured so they are not mixed up.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 422.0 Tm (Red is contractual expiry. That is the date the guarantee was issued to cover until. It is) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 408.0 Tm (the renewal decision date. It does not close the guarantee.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 386.0 Tm (Yellow is a renewal. A bank facility renewal is the date the sanctioned line itself must be) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 372.0 Tm (renewed. A guarantee marked due or in progress for renewal is also shown in yellow on its) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 358.0 Tm (expiry, so the renewal file is visible next to the red expiry.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 336.0 Tm (Green is the claim-period end. After expiry the beneficiary usually has a further window in) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 322.0 Tm (which to claim. When that green date passes, the bank may still need a discharge letter. The) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 308.0 Tm (guarantee is not released, and collateral is not freed, merely because the claim window has) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 294.0 Tm (closed.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 272.0 Tm (Fixed-deposit maturities stay on the calendar in a neutral chip. Expiry and claim reminders) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 258.0 Tm (belong to each guarantee, not to one setting for the whole book. Set the days on Master data) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 244.0 Tm (and settings, or on the guarantee itself. Those reminders appear in the exception centre.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 230.0 Tm (They are not sent as email.) Tj ET
+0.05 0.14 0.25 rg
+BT /F2 13 Tf 1 0 0 1 48 208.0 Tm (What the tracker checks for compliance) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 190.0 Tm (Legal compliance on this tracker is a control list, not a certificate. It does not replace) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 176.0 Tm (the deed, the bank, or the auditor. The bank's own non-fund rules, including the Reserve) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 162.0 Tm (Bank of India directions that take effect by 1 April 2026, bind the bank. This list is what) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 148.0 Tm (Ceigall Infra can evidence.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 126.0 Tm (Issued outstanding is a contingent liability under Ind AS 37 and is disclosed, not booked as) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 112.0 Tm (debt, unless a claim is probable. Received guarantees are contingent assets and are not) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 98.0 Tm (recognised, and they are never added to issued exposure. A disputed or invoked guarantee is) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 84.0 Tm (listed for a provision review.) Tj ET
+0.36 0.42 0.49 rg
+BT /F1 9 Tf 1 0 0 1 48 32 Tm (Ceigall Infra treasury handbook | page 3 of 4 | demonstration desk) Tj ET
+endstream 
+endobj
+8 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 595 842] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >> 
+endobj
+9 0 obj
+<< /Length 1383 >>
+stream
+0.05 0.14 0.25 rg
+48 806 120 3 re f
+0 0 0 rg
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 786.0 Tm (Three dates stay separate. Expiry is the contractual end. The claim end is the last day to) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 772.0 Tm (lodge a demand with the bank. The enforcement end is the last day a party may sue. Under) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 758.0 Tm (Section 28 of the Contract Act that enforcement period cannot be shorter than one year after) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 744.0 Tm (the event named in the deed. This tracker treats expiry as that event and will not save a) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 730.0 Tm (shorter date.) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 708.0 Tm (An electronic guarantee on NeSL does not close itself on the expiry date. The bank has to) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 694.0 Tm (update the status, and margin stays blocked until then. A paper original stays on the) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 680.0 Tm (release tracker until discharge. Closing the guarantee does not lift a fixed-deposit lien. A) Tj ET
+0.07 0.13 0.20 rg
+BT /F1 11 Tf 1 0 0 1 48 666.0 Tm (maker cannot approve their own request.) Tj ET
+0.36 0.42 0.49 rg
+BT /F1 9 Tf 1 0 0 1 48 32 Tm (Ceigall Infra treasury handbook | page 4 of 4 | demonstration desk) Tj ET
+endstream 
+endobj
+10 0 obj
+<< /Type /Page /Parent 11 /MediaBox [0 0 595 842] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >> 
+endobj
+11 0 obj
+<< /Type /Pages /Count 4 /Kids [4 0 R 6 0 R 8 0 R 10 0 R] >> 
+endobj
+12 0 obj
+<< /Type /Catalog /Pages 11 0 R >> 
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000082 00000 n 
+0000000154 00000 n 
+0000006364 00000 n 
+0000006498 00000 n 
+0000012888 00000 n 
+0000013022 00000 n 
+0000019056 00000 n 
+0000019190 00000 n 
+0000020626 00000 n 
+0000020761 00000 n 
+0000020839 00000 n 
+trailer
+<< /Size 13 /Root 12 0 R >>
+startxref
+20891
+%%EOF
